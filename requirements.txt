@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+plotly
+statsmodels
+pmdarima
+prophet
+tensorflow
+scikit-learn
+scipy
+jupyter
+kaleido
